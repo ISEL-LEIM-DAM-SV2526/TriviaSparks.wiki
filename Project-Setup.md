@@ -1,5 +1,3 @@
-# Project Setup
-
 ## Prerequisites
 
 | Tool | Version | Notes |

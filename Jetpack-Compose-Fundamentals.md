@@ -1,5 +1,3 @@
-# Jetpack Compose Fundamentals
-
 ## What We Deliver This Week
 
 Four screens, static data, fully themed with TriviaSparks. No state, no navigation, no ViewModel — just real UI that matches the Figma designs and runs on device.
